@@ -1,0 +1,3 @@
+loadstring(game:HttpGet("https://scriptblox.com/raw/Murder-Mystery-2-Auto-farm-Instawin-Silent-aim-KEYLESS-239281"))() 
+
+loadstring(game:HttpGet("https://scriptblox.com/raw/Brookhaven-RP-zerohubcc-keyless-opensource-234279"))()
